@@ -369,6 +369,17 @@ El plan distribuye **12 historias y 63 puntos en cinco Sprints de dos semanas**.
 | 5 | 9–10 | HU-12 (8), HU-11 (5) | 13 | 138 h | 35 h | 173 h |
 | **Total** | **10 semanas** | **12 historias** | **63** | **574 h** | **146 h** | **720 h** |
 
+### 8.1 Dependencias y orden de cierre
+
+| Sprint | Historia que debe completarse primero | Historia dependiente | Condición para cerrar la historia dependiente | Orden de cierre en Notion |
+| --- | --- | --- | --- | --- |
+| 2 | HU-09 · Cálculo de distancia y tiempo | HU-03 · Optimización de rutas | Validar el cálculo de HU-09 y comprobar que HU-03 utiliza las distancias como pesos del grafo. | Pendiente de verificar |
+| 3 | HU-04 · Registro de consumo | HU-10 · Indicadores de consumo | Validar el registro de HU-04 y comprobar que los indicadores de HU-10 se calculan con los datos registrados. | Pendiente de verificar |
+
+En el tablero, el revisor comprobará que la historia previa esté en **Hecho** y tenga evidencia de su Definition of Done antes de cerrar la dependiente. Si la dependiente ya figura en **Hecho** y la historia previa sigue pendiente o carece de evidencia, el revisor devolverá la dependiente a **En revisión** y registrará el motivo en su tarjeta.
+
+Para verificar el orden de cierre, se registrarán las fechas y horas en que ambas tarjetas pasaron a **Hecho** y la referencia al historial o a la evidencia correspondiente. El estado «Lista» del cierre académico corresponde al escenario simulado. La verificación del historial en Notion sigue pendiente de acceso al tablero.
+
 **Orden y mejora del trabajo con tres integrantes:**
 
 * **Sprint 1 — Base operativa y seguridad:** registrar rutas y vehículos, visualizar origen y destino y habilitar permisos. La colaboración permite integrar desde el inicio validaciones de datos y accesos, con revisión por otra persona.
