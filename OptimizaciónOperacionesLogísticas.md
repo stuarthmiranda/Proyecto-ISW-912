@@ -158,26 +158,45 @@ Se utilizará un **Ciclo de Vida Adaptativo (Ágil)**. Este enfoque permite evol
 El trabajo se estructurará en iteraciones llamadas **Sprints**, con una duración fija de **2 semanas** cada uno. Cada Sprint incluirá las ceremonias: Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective.
 
 ### 6.3 Estimación de Desarrolladores y Capacidad
-El equipo de tres integrantes planifica una dedicación parcial y variable durante cinco Sprints de dos semanas. Las horas de trabajo cubren implementación, apoyo, integración, pruebas y revisión. La dedicación total se calcula dividiendo esas horas entre 0,80 y redondeando hacia arriba por integrante y Sprint.
 
-| Sprint | Stuarth: trabajo / total | Cristopher: trabajo / total | Miguel: trabajo / total | Trabajo del equipo | Reserva incluida | Dedicación total |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 44 / 55 h | 42 / 53 h | 32 / 40 h | 118 h | 30 h | 148 h |
-| 2 | 48 / 60 h | 24 / 30 h | 40 / 50 h | 112 h | 28 h | 140 h |
-| 3 | 26 / 33 h | 26 / 33 h | 44 / 55 h | 96 h | 25 h | 121 h |
-| 4 | 24 / 30 h | 46 / 58 h | 40 / 50 h | 110 h | 28 h | 138 h |
-| 5 | 56 / 70 h | 30 / 38 h | 52 / 65 h | 138 h | 35 h | 173 h |
-| **Total** | **198 / 248 h** | **168 / 212 h** | **208 / 260 h** | **574 h** | **146 h** | **720 h** |
+El equipo planifica cinco Sprints de dos semanas con dedicación parcial. Las horas de esfuerzo se estiman por historia e integrante e incluyen implementación, apoyo, integración, pruebas y revisión. Los puntos de historia representan esfuerzo relativo. Las horas permiten comprobar si la carga cabe en la disponibilidad de cada integrante.
 
-Las **146 h de reserva** están incluidas en las 720 h presupuestadas. Después de cubrir ceremonias y coordinación, el saldo de cada Sprint puede utilizarse para corregir defectos, resolver problemas de integración o repetir pruebas. Si el saldo es insuficiente, el equipo revisará la disponibilidad individual y el efecto sobre costo, plazo y dependencias antes de ajustar el plan.
+#### Horas estimadas por historia
 
-**Desglose de referencia del Sprint 2 (112 h de trabajo y 28 h de reserva)**
+| Sprint | Historia | Puntos | Stuarth | Cristopher | Miguel | Esfuerzo total |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | HU-01 | 3 | 18 h | 4 h | 8 h | 30 h |
+| 1 | HU-02 | 5 | 4 h | 22 h | 8 h | 34 h |
+| 1 | HU-07 | 3 | 4 h | 14 h | 8 h | 26 h |
+| 1 | HU-08 | 5 | 18 h | 2 h | 8 h | 28 h |
+| 2 | HU-09 | 5 | 6 h | 2 h | 32 h | 40 h |
+| 2 | HU-03 | 8 | 42 h | 22 h | 8 h | 72 h |
+| 3 | HU-04 | 5 | 16 h | 16 h | 28 h | 60 h |
+| 3 | HU-10 | 3 | 10 h | 10 h | 16 h | 36 h |
+| 4 | HU-05 | 5 | 14 h | 12 h | 26 h | 52 h |
+| 4 | HU-06 | 8 | 10 h | 34 h | 14 h | 58 h |
+| 5 | HU-12 | 8 | 44 h | 12 h | 22 h | 78 h |
+| 5 | HU-11 | 5 | 12 h | 18 h | 30 h | 60 h |
+| **Total** | **12 historias** | **63** | **198 h** | **168 h** | **208 h** | **574 h** |
 
-* **Stuarth (48 h):** grafo y Dijkstra (24 h), API e integración (12 h), pruebas propias (6 h) y revisión de HU-09 (6 h).
-* **Cristopher (24 h):** conexión con la interfaz (12 h), comprobaciones de integración (8 h) y revisión del formato de pruebas (4 h).
-* **Miguel (40 h):** Haversine y estimación de tiempos (20 h), ruta de referencia y registro de pruebas (12 h) y revisión de HU-03 (8 h).
+En el Sprint 2, HU-09 incluye el cálculo de distancia y tiempo, la ruta de referencia, su registro de pruebas y la revisión. HU-03 incluye el grafo, Dijkstra, la interfaz, la integración y las pruebas. La integración de los pesos geográficos de HU-03 se programa después de validar HU-09.
 
-En Planning el equipo confirmará su disponibilidad y revisará las horas estimadas por tarea. Las 80 h por persona y Sprint representan el techo teórico de jornada completa. Los puntos expresan esfuerzo relativo y se conservan para describir el alcance planificado.
+#### Disponibilidad y comprobación de carga
+
+La disponibilidad de esta tabla corresponde a un **supuesto académico provisional** de dedicación semanal por persona, multiplicado por las dos semanas de cada Sprint. Por ejemplo, para el Sprint 2 se plantean 32 h semanales para Stuarth, 16 h para Cristopher y 26 h para Miguel. El equipo debe confirmar estos supuestos en el Sprint Planning.
+
+Cada celda muestra, en horas, **disponibilidad / esfuerzo de historias / reserva / saldo**. La reserva cubre ceremonias, coordinación e imprevistos. El saldo es el tiempo que queda después de descontar el esfuerzo y la reserva.
+
+| Sprint | Stuarth | Cristopher | Miguel | Total del equipo |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 56 / 44 / 11 / 1 | 56 / 42 / 11 / 3 | 44 / 32 / 8 / 4 | 156 / 118 / 30 / 8 |
+| 2 | 64 / 48 / 12 / 4 | 32 / 24 / 6 / 2 | 52 / 40 / 10 / 2 | 148 / 112 / 28 / 8 |
+| 3 | 36 / 26 / 7 / 3 | 36 / 26 / 7 / 3 | 56 / 44 / 11 / 1 | 128 / 96 / 25 / 7 |
+| 4 | 32 / 24 / 6 / 2 | 60 / 46 / 12 / 2 | 52 / 40 / 10 / 2 | 144 / 110 / 28 / 6 |
+| 5 | 72 / 56 / 14 / 2 | 40 / 30 / 8 / 2 | 68 / 52 / 13 / 3 | 180 / 138 / 35 / 7 |
+| **Total** | **260 / 198 / 50 / 12** | **224 / 168 / 44 / 12** | **272 / 208 / 52 / 12** | **756 / 574 / 146 / 36** |
+
+Con la disponibilidad supuesta de **756 h**, los 63 puntos del plan representan **574 h de trabajo estimado**. El presupuesto contempla **720 h** entre trabajo y reserva, con **36 h disponibles sin asignar**. Cada integrante tiene saldo positivo en los cinco Sprints. Si al confirmar la disponibilidad algún saldo resulta negativo, el equipo redistribuirá tareas o ajustará las historias comprometidas respetando sus dependencias y la revisión por otra persona.
 
 #### 6.3.1 Presupuesto de trabajo del equipo
 
@@ -512,6 +531,29 @@ En el Sprint 1, Stuarth asume las tareas originales 1.1 a 1.3 de HU-01 y HU-08; 
 
 Las **12 historias y sus 63 puntos** mantienen Sprint y responsables asignados. La sección 6.3 detalla la dedicación por integrante y la sección 9 recoge las tareas complementarias.
 
+### 11.1 Matriz RACI
+
+- **R** ejecuta la actividad.
+- **A** responde por el resultado y aprueba el cierre de la actividad.
+- **C** aporta información o criterio antes del cierre.
+- **I** recibe el resultado o el estado de la actividad.
+
+| Actividad | Stuarth (Product Owner y Backend) | Cristopher (Scrum Master y Frontend) | Miguel (QA y apoyo de Backend) |
+| --- | :---: | :---: | :---: |
+| Priorizar el Product Backlog y aclarar los criterios de aceptación | R/A | C | C |
+| Organizar el Sprint Planning y contrastar la carga con la disponibilidad y las dependencias | A | R | C |
+| Implementar HU-01, HU-03, HU-08 y HU-12 y adjuntar evidencia | R | C | A |
+| Implementar HU-02 y HU-07 y adjuntar evidencia | C | R | A |
+| Implementar HU-06 y adjuntar evidencia | A | R | C |
+| Implementar HU-04, HU-05, HU-09 y HU-10 y adjuntar evidencia | A | C | R |
+| Implementar HU-11 y adjuntar evidencia | C | A | R |
+| Dar seguimiento al tablero, los bloqueos y los límites de trabajo en curso | C | R/A | C |
+| Facilitar la Sprint Review y registrar la retroalimentación y los acuerdos | A | R | C |
+| Facilitar la retrospectiva y registrar acciones de mejora | C | R/A | C |
+| Preparar el resumen del Sprint y canalizar las consultas académicas | R/A | C | I |
+
+Cada actividad tiene una persona que aprueba su cierre. **R/A** indica que la misma persona ejecuta y responde por el resultado. En las filas de implementación, **A** es el revisor de la tabla anterior y comprueba la Definition of Done antes de mover la historia a Hecho, según la sección 12.6. Las decisiones operativas se aprueban según la regla de conformidad escrita de la sección 12.7.
+
 ---
 
 ## 12. Plan de Comunicaciones del Proyecto
@@ -720,7 +762,7 @@ Modalidad: Simulación académica. El acta recoge la demostración, los resultad
 
 Horario: 15:00 a 15:30 (30 minutos)
 Participantes: Stuarth Fabricio Miranda Rojas (Product Owner y Backend), Cristopher Quiros Araya (Scrum Master y Frontend) y Miguel Cruz Vargas (QA y apoyo de Backend).
-Interesada invitada: Valeria Mora, encargada de operaciones logísticas de la empresa del escenario (personaje ficticio, externo al equipo Scrum).
+Personas invitadas (personajes ficticios externos al equipo Scrum): Valeria Mora, encargada de operaciones logísticas, y Andrés Solano, supervisor de flota.
 
 Objetivo del Sprint: Registrar rutas y vehículos, mostrar el origen y el destino de una ruta en el mapa y aplicar permisos según el rol de cada usuario.
 
@@ -735,7 +777,7 @@ Resultado: En la simulación se cumplió el objetivo. Se usó una ruta de prueba
 
 Para el ejercicio se consideró cumplida la Definition of Done de la sección 10 en las cuatro historias, incluidos los criterios de aceptación y las pruebas unitarias, de humo, de integración y de regresión.
 
-Retroalimentación: Valeria Mora señaló que ver el origen y el destino en el mapa le ayudaba a confirmar que la ruta registrada correspondía al recorrido previsto. Propuso reutilizar esa ruta en el Sprint 2 para comprobar la distancia calculada y revisar el recorrido que recomienda el sistema.
+Retroalimentación: Valeria Mora señaló que ver el origen y el destino en el mapa le ayudaba a confirmar que la ruta registrada correspondía al recorrido previsto. Propuso reutilizar esa ruta en el Sprint 2 para comprobar la distancia calculada y revisar el recorrido que recomienda el sistema. Andrés Solano revisó la actualización del vehículo de prueba y propuso volver a abrir su ficha después de guardar para confirmar que los cambios se conservaran. El equipo acordó mantener esa comprobación como caso de regresión de HU-07.
 
 Acuerdo sobre el Product Backlog: Incluir la ruta de referencia como caso de prueba en las tarjetas de HU-09 y HU-03. Se conservaron las prioridades y las estimaciones de ambas historias.
 
