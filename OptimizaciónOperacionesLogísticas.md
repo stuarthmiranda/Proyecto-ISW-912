@@ -644,7 +644,7 @@ Cristopher mantendrá las decisiones generales en los **comentarios de la págin
 
 Cada registro contendrá: **fecha; asunto; HU, si corresponde; alternativas consideradas; decisión; personas que la aprobaron; responsable de aplicación; motivo y referencia a la evidencia disponible**. Las decisiones operativas dentro del alcance se tomarán con la conformidad escrita de al menos dos integrantes, incluida la persona responsable de aplicarlas. Si no se alcanza esa conformidad, se conservará la regla vigente y Stuarth canalizará la consulta en el seguimiento académico, sin detener trabajo no afectado. Las ausencias o el silencio no se contabilizarán como aprobación.
 
-Las asignaciones, los horarios y los límites WIP de esta versión se registran como definiciones de planificación autorizadas por el solicitante, no como acuerdos ya votados por los integrantes. Las decisiones posteriores no modificarán automáticamente el alcance, los puntos ni el cronograma. Las 12 historias se programan según las secciones 8 y 11; cualquier cambio posterior debe registrar su efecto sobre dependencias, capacidad y fecha de entrega.
+Las asignaciones, los horarios y los límites WIP de esta versión se registran como definiciones de planificación autorizadas por el solicitante, no como acuerdos ya votados por los integrantes. Cuando una decisión afecte el alcance, los puntos de historia o el cronograma, el equipo evaluará su impacto en las dependencias, la capacidad disponible y la fecha de entrega. Cristopher registrará la decisión y quiénes la aprobaron. Una vez documentada la aprobación, la persona responsable actualizará el Release Plan de la sección 8 y las asignaciones de la sección 11, según corresponda.
 
 ### 12.8. Conservación del alcance y estado de aplicación
 
@@ -771,7 +771,7 @@ Modalidad: Simulación académica. El acta recoge la demostración, los resultad
 
 ### 14.1. Sprint Review
 
-Horario: 15:00 a 15:30 (30 minutos)
+Horario: 15:00 a 15:30 (30 minutos, hora de Costa Rica)
 Participantes: Stuarth Fabricio Miranda Rojas (Product Owner y Backend), Cristopher Quiros Araya (Scrum Master y Frontend) y Miguel Cruz Vargas (QA y apoyo de Backend).
 Personas invitadas (personajes ficticios externos al equipo Scrum): Valeria Mora, encargada de operaciones logísticas, y Andrés Solano, supervisor de flota.
 
@@ -796,7 +796,7 @@ Avance frente al cronograma: En la simulación se completaron las cuatro histori
 
 ### 14.2. Sprint Retrospective
 
-Horario: 15:30 a 15:50 (20 minutos)
+Horario: 15:30 a 15:50 (20 minutos, hora de Costa Rica)
 Participantes: Stuarth Fabricio Miranda Rojas, Cristopher Quiros Araya y Miguel Cruz Vargas.
 Facilitador: Cristopher Quiros Araya.
 Formato: Empezar / Dejar de hacer / Continuar.
