@@ -115,7 +115,7 @@ El desarrollo del proyecto se plantea bajo una estructura matricial orientada a 
 
 ### Requerimientos Funcionales
 1. **RF-01 — Listo.** El sistema debe permitir registrar información relacionada con las rutas logísticas utilizadas por las empresas, incluyendo origen, destino, distancia y tiempo estimado.
-2. **RF-02 — Listo.** El sistema debe ofrecer una funcionalidad visual en mapas y optimizar rutas mediante el análisis de distancia, consumo de recursos y eficiencia operativa.
+2. **RF-02 — Listo.** El sistema debe mostrar el origen y el destino de la ruta en un mapa (HU-02) y calcular la ruta más corta mediante Dijkstra, usando la distancia de cada tramo como peso (HU-03). Cuando existan suficientes datos históricos, el sistema también debe recomendar rutas considerando el tiempo y el consumo de combustible estimados (HU-12). Si los datos son insuficientes, debe informar la limitación y permitir la optimización por distancia.
 3. **RF-03 — Listo.** El sistema debe registrar y mostrar indicadores asociados al uso de recursos, como combustible, materiales y tiempos de operación.
 4. **RF-04 — Listo.** El sistema debe generar reportes sobre eficiencia operativa, trazabilidad y uso de recursos para apoyar la toma de decisiones.
 5. **RF-05 — Listo.** El sistema debe permitir visualizar métricas relacionadas con sostenibilidad y el impacto ambiental asociado a las actividades logísticas.
@@ -390,7 +390,7 @@ Para verificar el orden de cierre, se registrarán las fechas y horas en que amb
 
 El equipo revisará el trabajo pendiente y el saldo de reserva durante cada Sprint. La reserva cubre coordinación e imprevistos dentro de la dedicación presupuestada.
 
-La tabla recoge la planificación de los cinco Sprints. **Cierre académico:** en el escenario se da por desarrollado el alcance de las doce historias (63 puntos planificados). En el Sprint 2 del escenario, HU-09 se considera completada antes de integrar sus pesos geográficos en HU-03, que completa la optimización de RF-02. El acta de la sección 14.1 documenta únicamente la Review simulada del Sprint 1 y sus 16 puntos.
+La tabla recoge la planificación de los cinco Sprints. **Cierre académico:** en el escenario se da por desarrollado el alcance de las doce historias (63 puntos planificados). En el Sprint 2 del escenario, HU-09 se considera completada antes de integrar sus pesos geográficos en HU-03, que cubre la optimización por distancia de RF-02. La recomendación por tiempo y consumo corresponde a HU-12 en el Sprint 5. El acta de la sección 14.1 documenta únicamente la Review simulada del Sprint 1 y sus 16 puntos.
 
 ---
 
@@ -555,7 +555,7 @@ Las **12 historias y sus 63 puntos** mantienen Sprint y responsables asignados. 
 | Organizar el Sprint Planning y contrastar la carga con la disponibilidad y las dependencias | A | R | C |
 | Implementar HU-01, HU-03, HU-08 y HU-12 y adjuntar evidencia | R | C | A |
 | Implementar HU-02 y HU-07 y adjuntar evidencia | C | R | A |
-| Implementar HU-06 y adjuntar evidencia | A | R | C |
+| Implementar HU-06 y adjuntar evidencia | C | R | A |
 | Implementar HU-04, HU-05, HU-09 y HU-10 y adjuntar evidencia | A | C | R |
 | Implementar HU-11 y adjuntar evidencia | C | A | R |
 | Dar seguimiento al tablero, los bloqueos y los límites de trabajo en curso | C | R/A | C |
