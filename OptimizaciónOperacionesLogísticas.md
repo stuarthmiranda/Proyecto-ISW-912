@@ -33,6 +33,7 @@
 | **0.18** | 24/11/2026 | Ajuste de dedicación y presupuesto | Estimación de 720 horas por proyecto, desglosadas por Sprint e integrante, con reserva incluida. Actualización del Release Plan, presupuesto y controles de carga. | Cristopher Quiros |
 | **0.19** | 25/11/2026 | Cierre académico | Actualización de las historias y los requisitos al cierre del escenario de cinco Sprints. | Cristopher Quiros |
 | **0.20** | 25/11/2026 | Sprint Review simulada | Incorporación de Valeria Mora como interesada ficticia externa al equipo Scrum y registro de su propuesta de reutilizar la ruta de prueba en el Sprint 2. | Cristopher Quiros |
+| **0.21** | 01/12/2026 | Semana 10 / Registro de Solicitudes de Cambio | Incorporación de dos casos reconstruidos a partir del historial: adición de HU-12 y ajuste de dedicación y presupuesto. | Codex |
 ---
 
 ## Tema/Nombre:
@@ -815,3 +816,21 @@ Acuerdos para el Sprint Backlog del Sprint 2
 |---|---|---|---|---|
 | Definir una ruta de prueba con coordenadas de origen y destino y una distancia esperada en kilómetros. Usar esa ruta como referencia para HU-09 y HU-03. | Stuarth Fabricio Miranda Rojas | 18/11/2026 | Miguel revisará que la tarjeta de HU-09 incluya las coordenadas, la distancia esperada y cómo se calculó. | Preparación del caso de prueba de HU-09 y HU-03. |
 | Preparar un formato para registrar las pruebas de HU-09 y HU-03. Incluir los datos de entrada, el resultado esperado y un campo para anotar el resultado obtenido. | Miguel Cruz Vargas | 27/11/2026 | Cristopher revisará que el formato incluya los tres campos para ambas historias. El campo de resultado obtenido quedará como «Pendiente de ejecución» hasta que se realice cada prueba. | Preparación del registro de pruebas de HU-09 y HU-03. |
+
+## 15. Registro de Solicitudes de Cambio — Semana 10
+
+### 15.1 Flujo de evaluación y decisión
+
+1. Quien solicita el cambio comunica a Cristopher qué propone y el motivo. Cristopher asigna un ID y registra la fecha y el solicitante.
+2. Stuarth y las personas afectadas evalúan el impacto en alcance, tiempo, costo y riesgo, junto con las dependencias y la capacidad del equipo.
+3. El equipo decide si aprueba, difiere o rechaza la solicitud. Se aplica la regla de conformidad escrita de la sección 12.7 y se registra la justificación.
+4. Cristopher registra la decisión y su evidencia. Si se aprueba, la persona responsable actualiza los artefactos afectados y registra el Sprint previsto cuando corresponda.
+
+### 15.2 Solicitudes registradas
+
+Los casos se reconstruyeron a partir del historial de versiones. La fecha corresponde al cambio documentado. «Aprobado en el escenario académico» indica que el cambio quedó incorporado al plan y se usa como decisión del ejercicio. La identidad del solicitante original y la conformidad escrita de los aprobadores no constan en las entradas citadas.
+
+| ID y fecha documentada | Solicitante | Solicitud y motivo | Impacto en alcance, tiempo, costo y riesgo | Decisión y justificación | Responsable y Sprint | Referencia |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC-01 · 10/11/2026 | Sin registro | Incorporar recomendaciones de rutas con IA para considerar tiempo y consumo estimados cuando haya suficientes datos históricos. | **Alcance:** incorpora HU-12, de 8 puntos, y lleva el backlog de 55 a 63 puntos. **Tiempo:** queda sin Sprint en la v0.14 y se programa para el Sprint 5 en la replanificación, dentro de las diez semanas. **Costo:** el plan vigente estima 78 h para HU-12, equivalentes a ₡1.341.756 a la tarifa base, incluidas en el presupuesto de trabajo y sin prorratear la reserva. **Riesgo:** datos históricos insuficientes para evaluar el modelo. HU-12 prevé informar esa limitación y ofrecer Dijkstra. | **Aprobado en el escenario académico.** La recomendación amplía el análisis a tiempo y consumo cuando los datos lo permiten, con una alternativa disponible si son insuficientes. | Stuarth implementa HU-12. Miguel revisa. **Sprint 5.** | Versiones 0.14 y 0.15, secciones 6.3, 7.3, 8 y 11. |
+| SC-02 · 24/11/2026 | Sin registro | Ajustar la dedicación y el presupuesto para que la carga estimada por historia, la coordinación y la reserva puedan contrastarse con la capacidad por integrante. | **Alcance:** conserva las 12 historias y 63 puntos. **Tiempo:** conserva los cinco Sprints de dos semanas y ajusta la dedicación por persona. **Costo:** la estimación vigente es de 720 h, incluidas 146 h de reserva, por ₡12.385.440 a la tarifa base. **Riesgo:** la disponibilidad sigue siendo provisional. Si al confirmarla aparece un déficit, se redistribuye el trabajo o se ajusta el compromiso respetando sus dependencias. | **Aprobado en el escenario académico.** El desglose permite verificar la carga individual y dejar una reserva explícita para coordinación e imprevistos. | Stuarth contrasta la carga en Planning y Review. Cristopher mantiene el registro. **Aplica al Release Plan de los Sprints 1–5.** | Versión 0.18, secciones 6.3, 6.3.1, 8 y riesgo R-09 de la sección 13.3. |
