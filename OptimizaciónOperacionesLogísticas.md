@@ -34,6 +34,7 @@
 | **0.19** | 25/11/2026 | Cierre académico | Actualización de las historias y los requisitos al cierre del escenario de cinco Sprints. | Cristopher Quiros |
 | **0.20** | 25/11/2026 | Sprint Review simulada | Incorporación de Valeria Mora como interesada ficticia externa al equipo Scrum y registro de su propuesta de reutilizar la ruta de prueba en el Sprint 2. | Cristopher Quiros |
 | **0.21** | 01/12/2026 | Semana 10 / Registro de Solicitudes de Cambio | Incorporación de dos casos reconstruidos a partir del historial: adición de HU-12 y ajuste de dedicación y presupuesto. | Codex |
+| **0.22** | 01/12/2026 | Semana 10 / Working Agreements | Incorporación de nueve acuerdos de trabajo verificables, con revisión propuesta y conformidad de los tres integrantes. | Codex |
 ---
 
 ## Tema/Nombre:
@@ -834,3 +835,23 @@ Las dos solicitudes son simuladas y se basan en cambios documentados en el histo
 | --- | --- | --- | --- | --- | --- | --- |
 | SC-01 · 10/11/2026 | Valeria Mora (encargada de operaciones logísticas, personaje ficticio) | Incorporar recomendaciones de rutas con IA para considerar tiempo y consumo estimados cuando haya suficientes datos históricos. | **Alcance:** incorpora HU-12, de 8 puntos, y lleva el backlog de 55 a 63 puntos. **Tiempo:** queda sin Sprint en la v0.14 y se programa para el Sprint 5 en la replanificación, dentro de las diez semanas. **Costo:** el plan vigente estima 78 h para HU-12, equivalentes a ₡1.341.756 a la tarifa base, incluidas en el presupuesto de trabajo y sin prorratear la reserva. **Riesgo:** datos históricos insuficientes para evaluar el modelo. HU-12 prevé informar esa limitación y ofrecer Dijkstra. | **Aprobado en el escenario académico.** La recomendación amplía el análisis a tiempo y consumo cuando los datos lo permiten, con una alternativa disponible si son insuficientes. | Stuarth implementa HU-12. Miguel revisa. **Sprint 5.** | Versiones 0.14 y 0.15, secciones 6.3, 7.3, 8 y 11. |
 | SC-02 · 24/11/2026 | Valeria Mora (encargada de operaciones logísticas, personaje ficticio) | Ajustar la dedicación y el presupuesto para que la carga estimada por historia, la coordinación y la reserva puedan contrastarse con la capacidad por integrante. | **Alcance:** conserva las 12 historias y 63 puntos. **Tiempo:** conserva los cinco Sprints de dos semanas y ajusta la dedicación por persona. **Costo:** la estimación vigente es de 720 h, incluidas 146 h de reserva, por ₡12.385.440 a la tarifa base. **Riesgo:** la disponibilidad sigue siendo provisional. Si al confirmarla aparece un déficit, se redistribuye el trabajo o se ajusta el compromiso respetando sus dependencias. | **Aprobado en el escenario académico.** El desglose permite verificar la carga individual y dejar una reserva explícita para coordinación e imprevistos. | Stuarth contrasta la carga en Planning y Review. Cristopher mantiene el registro. **Aplica al Release Plan de los Sprints 1–5.** | Versión 0.18, secciones 6.3, 6.3.1, 8 y riesgo R-09 de la sección 13.3. |
+
+## 16. Acuerdos de trabajo del equipo (Working Agreements) — Semana 10
+
+Estos acuerdos recogen las prácticas del Plan de Comunicaciones, la Definition of Done y el flujo de cambios. El equipo los revisa al final de cada Sprint en la retrospectiva.
+
+| ID | Acuerdo | Cómo lo comprobamos |
+| --- | --- | --- |
+| AT-01 | Compartimos en el Daily Scrum el avance, el siguiente paso y los bloqueos de cada historia activa. Si alguien se ausenta de la ventana acordada, deja su actualización antes del Daily. | Comentarios fechados en las tarjetas de Notion. |
+| AT-02 | Actualizamos el estado de cada historia el mismo día de trabajo en que cambia y registramos el motivo en su tarjeta. | Fecha del cambio y comentario en la tarjeta. |
+| AT-03 | Mantenemos un máximo de dos tarjetas en «En proceso» y dos en «En revisión». Si una columna llega a su límite, ayudamos a terminar o revisar las tarjetas que ya están en ella. | Conteo de tarjetas por columna en el Daily Scrum. |
+| AT-04 | En el Sprint Planning contrastamos las horas disponibles por persona con el esfuerzo y la reserva, y acordamos el orden de las historias dependientes. | Resumen del Planning con capacidad, carga y dependencias. |
+| AT-05 | Pasamos una historia a «Hecho» después de que otro integrante compruebe la evidencia de sus criterios de aceptación y de la Definition of Done. | Resultados de las pruebas y conformidad del revisor en la tarjeta. Los resultados simulados se identifican como tales. |
+| AT-06 | Comunicamos cada bloqueo al detectarlo y registramos la primera respuesta a más tardar en el siguiente Daily Scrum. Si sigue abierto durante dos Dailies consecutivos, Cristopher lo escala a Stuarth. | Comentario con fecha, impacto, ayuda requerida, respuesta y escalamiento cuando corresponda. |
+| AT-07 | Ante un desacuerdo, anotamos las alternativas y su impacto, y buscamos una decisión escrita de al menos dos integrantes, incluida la persona responsable de aplicarla. Si continúa el desacuerdo, mantenemos la regla vigente y Stuarth lleva la consulta al siguiente espacio de clase. | Registro de la decisión con nombres y justificación, o de la consulta planteada, según la sección 12.7. |
+| AT-08 | Evaluamos y registramos las propuestas que cambien alcance, puntos, costo o fechas antes de incorporarlas al plan. | Solicitud con impacto, decisión, responsable y Sprint cuando corresponda, según la sección 15. |
+| AT-09 | En cada retrospectiva revisamos los acuerdos y registramos de una a tres acciones de mejora con responsable, fecha y forma de comprobarlas. Incorporamos esas acciones al siguiente Sprint Backlog. | Acta de retrospectiva y acciones visibles en el Sprint Backlog siguiente. |
+
+**Primera revisión propuesta:** 04/12/2026, en la retrospectiva de referencia del ejercicio. Las revisiones posteriores se registrarán en el acta de cada retrospectiva.
+
+**Conformidad del equipo (01/12/2026):** Stuarth Fabricio Miranda Rojas, Cristopher Quiros Araya y Miguel Cruz Vargas estamos de acuerdo con aplicar los nueve acuerdos de trabajo.
