@@ -33,8 +33,8 @@
 | **0.18** | 24/11/2026 | Ajuste de dedicación y presupuesto | Estimación de 720 horas por proyecto, desglosadas por Sprint e integrante, con reserva incluida. Actualización del Release Plan, presupuesto y controles de carga. | Cristopher Quiros |
 | **0.19** | 25/11/2026 | Cierre académico | Actualización de las historias y los requisitos al cierre del escenario de cinco Sprints. | Cristopher Quiros |
 | **0.20** | 25/11/2026 | Sprint Review simulada | Incorporación de Valeria Mora como interesada ficticia externa al equipo Scrum y registro de su propuesta de reutilizar la ruta de prueba en el Sprint 2. | Cristopher Quiros |
-| **0.21** | 01/12/2026 | Semana 10 / Registro de Solicitudes de Cambio | Incorporación de dos casos reconstruidos a partir del historial: adición de HU-12 y ajuste de dedicación y presupuesto. | Codex |
-| **0.22** | 01/12/2026 | Semana 10 / Working Agreements | Incorporación de nueve acuerdos de trabajo verificables, con revisión propuesta y conformidad de los tres integrantes. | Codex |
+| **0.21** | 01/12/2026 | Semana 10 / Registro de Solicitudes de Cambio | Incorporación de dos casos reconstruidos a partir del historial: adición de HU-12 y ajuste de dedicación y presupuesto. | Cristopher Quiros |
+| **0.22** | 01/12/2026 | Semana 10 / Working Agreements | Incorporación de nueve acuerdos de trabajo verificables, con revisión propuesta y conformidad de los tres integrantes. | Cristopher Quiros |
 ---
 
 ## Tema/Nombre:
