@@ -362,6 +362,10 @@ A continuación, se detallan las 12 Historias de Usuario principales que engloba
 
 El plan distribuye **12 historias y 63 puntos en cinco Sprints de dos semanas**. La dedicación se estima por integrante según el trabajo y las dependencias.
 
+**Inicio del Sprint 1.** Para el cronograma simulado se toma como fecha de inicio el **lunes 2 de noviembre de 2026**, con la Sprint Review de referencia el **viernes 13 de noviembre de 2026**, al cierre de la segunda semana.
+
+**Velocidad inicial y actualización.** El equipo usa **16 puntos por Sprint como referencia inicial**, a partir de la carga planificada del Sprint 1. Al cierre de cada Sprint Review, Cristopher registrará los puntos de las historias aceptadas que cumplan la Definition of Done. En el siguiente Sprint Planning, el equipo usará el promedio de los Sprints cerrados que tengan resultados registrados como referencia y lo contrastará con las horas disponibles y las dependencias antes de acordar la carga. El registro identificará cuáles resultados corresponden a la simulación académica.
+
 | Sprint | Semanas | Historias y puntos | Puntos planificados | Horas de trabajo | Reserva | Dedicación total |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | 1 | 1–2 | HU-01 (3), HU-02 (5), HU-07 (3), HU-08 (5) | 16 | 118 h | 30 h | 148 h |
