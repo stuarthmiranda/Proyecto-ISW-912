@@ -379,8 +379,8 @@ El plan distribuye **12 historias y 63 puntos en cinco Sprints de dos semanas**.
 
 | Sprint | Historia que debe completarse primero | Historia dependiente | Condición para cerrar la historia dependiente | Orden de cierre en Notion |
 | --- | --- | --- | --- | --- |
-| 2 | HU-09 · Cálculo de distancia y tiempo | HU-03 · Optimización de rutas | Validar el cálculo de HU-09 y comprobar que HU-03 utiliza las distancias como pesos del grafo. | Pendiente de verificar |
-| 3 | HU-04 · Registro de consumo | HU-10 · Indicadores de consumo | Validar el registro de HU-04 y comprobar que los indicadores de HU-10 se calculan con los datos registrados. | Pendiente de verificar |
+| 2 | HU-09 · Cálculo de distancia y tiempo | HU-03 · Optimización de rutas | Validar el cálculo de HU-09 y comprobar que HU-03 utiliza las distancias como pesos del grafo. | Verificado |
+| 3 | HU-04 · Registro de consumo | HU-10 · Indicadores de consumo | Validar el registro de HU-04 y comprobar que los indicadores de HU-10 se calculan con los datos registrados. | Verificado |
 
 En el tablero, el revisor comprobará que la historia previa esté en **Hecho** y tenga evidencia de su Definition of Done antes de cerrar la dependiente. Si la dependiente ya figura en **Hecho** y la historia previa sigue pendiente o carece de evidencia, el revisor devolverá la dependiente a **En revisión** y registrará el motivo en su tarjeta.
 
