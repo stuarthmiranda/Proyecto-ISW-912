@@ -392,6 +392,8 @@ Para verificar el orden de cierre, se registrarán las fechas y horas en que amb
 
 El equipo revisará el trabajo pendiente y el saldo de reserva durante cada Sprint. La reserva cubre coordinación e imprevistos dentro de la dedicación presupuestada.
 
+**Seguimiento del release (burndown).** El saldo inicial es de 63 puntos. Al cierre de cada Sprint Review, Cristopher actualizará el gráfico descontando del saldo anterior los puntos de las historias aceptadas en ese Sprint y registrará los puntos que queden pendientes. Las historias que sigan abiertas conservan sus puntos en el saldo. En la Review simulada del Sprint 1 se aceptaron 16 puntos, por lo que quedaron 47 pendientes.
+
 La tabla recoge la planificación de los cinco Sprints. **Cierre académico:** en el escenario se da por desarrollado el alcance de las doce historias (63 puntos planificados). En el Sprint 2 del escenario, HU-09 se considera completada antes de integrar sus pesos geográficos en HU-03, que cubre la optimización por distancia de RF-02. La recomendación por tiempo y consumo corresponde a HU-12 en el Sprint 5. El acta de la sección 14.1 documenta únicamente la Review simulada del Sprint 1 y sus 16 puntos.
 
 ---
